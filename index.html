@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gli Dèi Dentro di Noi — Archetipi Greci (Jean Shinoda Bolen)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#fff;color:#111;min-height:100vh}
+#w{max-width:880px;margin:0 auto;padding:1.5rem 1rem}
+.sub{font-size:13px;color:#666;margin-bottom:1rem}
+#nav{display:flex;border-bottom:1px solid #e5e5e5;margin-bottom:1.5rem;overflow-x:auto;gap:0}
+.nb{background:none;border:none;padding:.55rem 1.1rem;font-size:13px;color:#666;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+.nb:hover{color:#111}
+.nb.on{color:#111;border-bottom:2px solid #111;font-weight:500}
+.sec{display:none}.sec.on{display:block}
+.leg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:1rem}
+.li{display:flex;align-items:center;gap:5px;font-size:12px;color:#666}
+.ld{width:9px;height:9px;border-radius:50%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.card{background:#fff;border:0.5px solid #e0e0e0;border-radius:12px;padding:1rem;border-top:3px solid}
+.av{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:500;margin-bottom:.5rem}
+.cn{font-size:15px;font-weight:500;color:#111;margin-bottom:.2rem}
+.bg{display:inline-block;font-size:11px;padding:2px 8px;border-radius:4px;margin-bottom:.5rem;font-weight:500}
+.ds{font-size:12px;color:#555;line-height:1.5;margin-bottom:.5rem}
+.lbl{font-size:11px;color:#999;text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+.tags{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:.4rem}
+.tag{font-size:11px;padding:2px 7px;border-radius:3px;background:#f2f2f2;color:#555}
+.stag{font-size:11px;padding:2px 7px;border-radius:3px;background:#FAEEDA;color:#633806}
+.ex{font-size:11px;color:#888;margin-top:.4rem;padding-top:.4rem;border-top:0.5px solid #e5e5e5}
+.tbl-w{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:.5rem}
+th{font-weight:500;text-align:left;padding:.5rem .75rem;font-size:11px;color:#666;border-bottom:1px solid #e5e5e5;text-transform:uppercase;letter-spacing:.04em}
+td{padding:.5rem .75rem;border-bottom:0.5px solid #e5e5e5;color:#111;vertical-align:middle}
+tr:hover td{background:#fafafa}
+.qtr{display:flex;gap:8px;margin-bottom:1.5rem;flex-wrap:wrap}
+.qt{background:#f5f5f5;border:0.5px solid #ccc;border-radius:8px;padding:.4rem 1.1rem;font-size:13px;cursor:pointer;color:#111}
+.qt.on{background:#111;color:#fff;border-color:#111}
+.qb{margin-bottom:1.25rem}
+.ql{font-size:14px;font-weight:500;color:#111;margin-bottom:.6rem}
+.qn{color:#888;font-weight:400}
+.opts{display:grid;gap:5px}
+.opt{background:#fff;border:0.5px solid #ccc;border-radius:8px;padding:.6rem .9rem;font-size:13px;cursor:pointer;text-align:left;color:#111}
+.opt:hover{border-color:#888;background:#fafafa}
+.opt.sel{border-color:#111;background:#f5f5f5;font-weight:500}
+.sub-btn{display:block;margin:1.25rem auto 0;padding:.55rem 1.5rem;background:#111;color:#fff;border:none;border-radius:8px;font-size:14px;cursor:pointer}
+.res{text-align:center;padding:1.5rem;background:#fafafa;border-radius:12px;border:0.5px solid #e0e0e0;margin-top:1rem;display:none}
+.rn{font-size:20px;font-weight:500;color:#111;margin:.5rem 0}
+.rd{font-size:13px;color:#555;line-height:1.6;text-align:left}
+.rst{background:none;border:0.5px solid #888;border-radius:8px;padding:.35rem 1rem;font-size:13px;cursor:pointer;color:#666;margin-top:.75rem}
+.myth{background:#fff;border:0.5px solid #e0e0e0;border-radius:12px;padding:1.1rem 1.25rem;margin-bottom:1rem;border-left:4px solid}
+.mna{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.25rem}
+.mti{font-size:16px;font-weight:500;color:#111;margin-bottom:.6rem;line-height:1.4}
+.mtx{font-size:13px;color:#555;line-height:1.7;margin-bottom:.75rem}
+.mbox{border-radius:8px;padding:.75rem 1rem;margin-bottom:.6rem}
+.mbox-lbl{font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.05em;margin-bottom:.3rem}
+.mbox-txt{font-size:13px;line-height:1.6}
+.mq{background:#f7f7f7;border:0.5px solid #e0e0e0;border-radius:8px;padding:.7rem 1rem;margin-top:.75rem}
+.mq-lbl{font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:.05em;color:#999;margin-bottom:.3rem}
+.mq-txt{font-size:13px;color:#111;line-height:1.5;font-style:italic}
+</style>
+</head>
+<body>
+<div id="w">
+  <div style="margin-bottom:.4rem"><strong style="font-size:17px">Gli Dèi Dentro di Noi</strong></div>
+  <div class="sub">Da Jean Shinoda Bolen — <em>Le dee dentro la donna</em> (1984) / <em>Gli dèi dentro l'uomo</em> (1989)</div>
+  <div id="nav"></div>
+  <div id="s-miti" class="sec"></div>
+  <div id="s-quiz" class="sec"></div>
+  <div id="s-dee" class="sec"></div>
+  <div id="s-dei" class="sec"></div>
+  <div id="s-tavola" class="sec"></div>
+</div>
+<script>
+const C={
+  vergine:{b:'#1D9E75',av:'#E1F5EE',avt:'#085041',bg:'#E1F5EE',bgt:'#085041'},
+  vulnerabile:{b:'#D4537E',av:'#FBEAF0',avt:'#72243E',bg:'#FBEAF0',bgt:'#72243E'},
+  alchemica:{b:'#7F77DD',av:'#EEEDFE',avt:'#3C3489',bg:'#EEEDFE',bgt:'#3C3489'},
+  olimpo:{b:'#BA7517',av:'#FAEEDA',avt:'#633806',bg:'#FAEEDA',bgt:'#633806'},
+  mare:{b:'#378ADD',av:'#E6F1FB',avt:'#0C447C',bg:'#E6F1FB',bgt:'#0C447C'},
+  infero:{b:'#888780',av:'#F1EFE8',avt:'#444441',bg:'#F1EFE8',bgt:'#444441'},
+};
+const DEE=[
+  {id:'atena',ab:'ATH',nome:'Atena',cat:'vergine',cl:'Dea vergine',kw:['razionale','strategica','competente'],om:'fredda emotivamente',ds:'Pensa prima di sentire. Eccelle nello studio e nel lavoro. Preferisce la mente al cuore.',ex:'Hermione Granger, Velma (Scooby-Doo), Lisa Simpson'},
+  {id:'artemide',ab:'ART',nome:'Artemide',cat:'vergine',cl:'Dea vergine',kw:['indipendente','competitiva','leale'],om:'rigida, fatica a essere vulnerabile',ds:'Ha uno scopo chiaro e non si devia. Ama la libertà e non si definisce attraverso gli altri.',ex:'Katniss Everdeen (Hunger Games), Merida (Brave), Mulan'},
+  {id:'estia',ab:'EST',nome:'Estia',cat:'vergine',cl:'Dea vergine',kw:['interiore','tranquilla','presente'],om:'si isola, invisibile agli altri',ds:'Trova pace nel silenzio e nelle routine. Non cerca i riflettori. Il suo centro è interiore.',ex:"Chihiro (La città incantata), Elsa prima dell'incoronazione (Frozen)"},
+  {id:'era',ab:'ERA',nome:'Era',cat:'vulnerabile',cl:'Dea vulnerabile',kw:['leale','ambiziosa','determinata'],om:'gelosa, dipendente dal partner',ds:'La sua identità passa molto attraverso la relazione. Sa essere potente, ma rischia di perdersi nel legame.',ex:'Cersei Lannister (GoT), la strega di Biancaneve, Wanda Maximoff (WandaVision)'},
+  {id:'demetra',ab:'DEM',nome:'Demetra',cat:'vulnerabile',cl:'Dea vulnerabile',kw:['premurosa','generosa','nutrente'],om:'soffocante, si dimentica di sé',ds:'Vuole prendersi cura di tutti. Difficile per lei ricevere — è abituata solo a dare.',ex:'Molly Weasley (Harry Potter), Mufasa (Il Re Leone)'},
+  {id:'persefone',ab:'PER',nome:'Persefone',cat:'vulnerabile',cl:'Dea vulnerabile',kw:['adattabile','empatica','intuitiva'],om:'passiva, lascia decidere gli altri',ds:'Molto ricettiva agli altri. Mediativa. La sua forza è nella profondità emotiva.',ex:'Bella Swan (Twilight), Cenerentola, Eleven — stagioni iniziali (Stranger Things)'},
+  {id:'afrodite',ab:'AFR',nome:'Afrodite',cat:'alchemica',cl:'Alchemica',kw:['creativa','magnetica','vitale'],om:"instabile, dipendente dall'approvazione",ds:"Dove passa lei, c'è energia. Ama la bellezza e la creazione. Trasforma tutto ciò che tocca.",ex:'Barbie (film 2023), Ariel (La Sirenetta), Sabrina Carpenter'},
+];
+const DEI=[
+  {id:'zeus',ab:'ZEU',nome:'Zeus',cat:'olimpo',cl:'Olimpo',kw:['leader','visionario','carismatico'],om:'arrogante, non sopporta chi lo sfida',ds:'Nato per comandare. Pensa in grande, vuole il controllo. Difficoltà ad accettare di essere uguale agli altri.',ex:'Walter White (Breaking Bad), Thanos (Marvel), Mufasa'},
+  {id:'apollo',ab:'APO',nome:'Apollo',cat:'olimpo',cl:'Olimpo',kw:['razionale','perfezionista','artistico'],om:'distante emotivamente, critico',ds:'Ama le regole, la forma, la perfezione. Eccelle nelle arti e nella logica.',ex:'Sherlock Holmes, Light Yagami (Death Note), Sheldon Cooper'},
+  {id:'ermes',ab:'ERM',nome:'Ermes',cat:'olimpo',cl:'Olimpo',kw:['comunicatore','curioso','veloce'],om:'superficiale, evita la profondità',ds:'Si muove tra i mondi. Parla con tutti, capisce tutto. Il rischio è non fermarsi mai.',ex:'Spider-Man (Tom Holland), Fred e George Weasley, Deadpool'},
+  {id:'ares',ab:'ARE',nome:'Ares',cat:'olimpo',cl:'Olimpo',kw:['coraggioso','appassionato','presente'],om:'impulsivo, aggressivo',ds:'Vive pienamente il momento. Non calcola, sente. La forza è la presenza totale.',ex:'Vegeta (Dragon Ball), Sasuke (Naruto), Achille'},
+  {id:'poseidone',ab:'POS',nome:'Poseidone',cat:'mare',cl:'Mare',kw:['intenso','empatico','istintivo'],om:'umore instabile, travolto dalle emozioni',ds:'Le emozioni lo attraversano come onde. Grande empatia, grande profondità.',ex:'Percy Jackson, Aquaman, Bruno (Encanto)'},
+  {id:'dioniso',ab:'DIO',nome:'Dioniso',cat:'mare',cl:'Mare',kw:['gioioso','creativo','comunitario'],om:'eccessi, difficoltà con i limiti',ds:'Porta gioia, comunità, estasi. Molto connesso alle emozioni proprie e altrui.',ex:'Jack Sparrow, Maui (Moana), Hagrid (Harry Potter)'},
+  {id:'efesto',ab:'EFE',nome:'Efesto',cat:'infero',cl:'Inferi',kw:['creativo','tenace','artigiano'],om:'rancoroso, isolato',ds:'Crea cose bellissime con le mani e la mente. Ha conosciuto il rifiuto e non lo dimentica.',ex:'Tony Stark (Iron Man), Hiro Hamada (Big Hero 6), Quasimodo'},
+  {id:'ade',ab:'ADE',nome:'Ade',cat:'infero',cl:'Inferi',kw:['profondo','riflessivo','leale'],om:'isolato, difficile da raggiungere',ds:'Vive in profondità. Non cerca la ribalta. La sua ricchezza è interiore.',ex:'Batman, Zemo (Marvel), Itachi Uchiha (Naruto)'},
+];
+const MITI=[
+  {arch:'Atena',col:'#1D9E75',titolo:'Atena e Aracne: quando il talento diventa gara',
+   testo:'Aracne era una ragazza di umile famiglia con un talento straordinario: tesseva in modo così meraviglioso che le persone venivano da lontano solo per guardarla lavorare. A un certo punto, però, cominciò a vantarsi di essere brava quanto — anzi, più di — Atena stessa. La dea, che non reggeva la sfida alla sua competenza, si presentò da lei e la sfidò a duello. Entrambe tesserono. Aracne creò qualcosa di bellissimo — e ridicolizzò gli dèi nel farlo. Atena, furiosa e incapace di accettare di aver perso, distrusse il telaio. Aracne, umiliata, si impiccò. Atena, forse per rimorso, la trasformò in ragno — condannata a tessere per sempre.',
+   lettura:"Atena è brillante, ma ha un punto cieco: non sopporta chi la supera. La sua reazione non è quella di un'adulta matura — è quella di chi lega tutta la propria identità all'essere la migliore. Quando Aracne la sfida, Atena non vede una rivale: vede una minaccia alla sua esistenza.",
+   domanda:"Conosci qualcuno — o riconosci te stesso — che quando perde fa fatica ad ammetterlo? Cosa succede quando l'autostima dipende solo dai risultati?"},
+  {arch:'Artemide',col:'#1D9E75',titolo:"Artemide e Atteone: i confini non si attraversano",
+   testo:"Atteone era un cacciatore, bravo e rispettoso — non aveva cattive intenzioni. Ma un giorno, seguendo una preda nella foresta, si ritrovò per caso in una radura dove Artemide stava facendo il bagno con le sue ninfe. La dea lo vide. Non ci fu avvertimento, nessuna possibilità di spiegare. Atteone fu trasformato istantaneamente in cervo. I suoi stessi cani, senza riconoscerlo, lo sbranarono.",
+   lettura:"Artemide non valuta le intenzioni: valuta la violazione. I suoi confini sono assoluti. Questo la protegge — è autonoma, libera, potente. Ma quella stessa rigidità può diventare una prigione: non c'è spazio per l'errore involontario, per il perdono, per la complessità.",
+   domanda:"È giusto avere confini netti? Quando la protezione di sé stessi diventa eccessiva? Hai mai messo distanza da qualcuno senza dargli la possibilità di spiegarsi?"},
+  {arch:'Demetra',col:'#D4537E',titolo:'Demetra e Persefone: lasciare andare',
+   testo:"Persefone, la figlia di Demetra, raccoglieva fiori in un prato quando la terra si aprì e Ade la trascinò negli inferi. Demetra impazzì dal dolore: smise di badare alla terra, i raccolti morirono, gli uomini cominciarono a morire di fame. Zeus alla fine cedette e trattò con Ade il ritorno di Persefone. Ma Persefone aveva mangiato sei semi di melograno negli inferi — e chi mangia negli inferi non può tornare del tutto. Da allora sei mesi l'anno Persefone torna da Ade: è l'inverno. Quando torna da sua madre, è primavera.",
+   lettura:"Demetra ama sua figlia in modo totale — ma quel modo è anche soffocante. Quando Persefone sparisce, Demetra non riesce a funzionare. E il dettaglio più sottile del mito è questo: Persefone quei sei semi li ha mangiati. Forse, in qualche modo, non voleva tornare del tutto.",
+   domanda:"Conosci qualcuno che ama in modo così intenso da diventare pesante? Hai mai sentito il bisogno di sparire per trovare spazio per te stesso?"},
+  {arch:'Dioniso',col:'#378ADD',titolo:'Dioniso e Penteo: cosa succede se reprimi tutto',
+   testo:"Dioniso arrivò a Tebe portando vino, musica, danza, liberazione. Invitò tutti a partecipare — uomini, donne, nobili e servi. Il re Penteo si rifiutò: era un uomo di ordine, di legge, di controllo. Trovava il dio ridicolo e pericoloso. Dioniso, con un sorriso, cominciò a giocare con lui. Lo convinse — travestito da donna — ad andare a spiare le Baccanti sul monte. Le donne lo scoprirono. In stato di trance, lo fecero a pezzi. Sua madre Agave lo uccise con le proprie mani, credendo di aver catturato un leone.",
+   lettura:"Penteo credeva di poter ignorare la parte irrazionale di sé — emozioni, corpo, piacere, eccesso. Ma quella parte non scompare: si accumula. E quando esplode, esplode in modo distruttivo. Il mito dice: quello che non integri, ti domina.",
+   domanda:"C'è qualcosa di te che tieni nascosto perché ti sembra troppo? Cosa succede quando si reprime tutto per sembrare sempre composti?"},
+  {arch:'Efesto',col:'#888780',titolo:"Efesto: il figlio rifiutato che costruisce meraviglie",
+   testo:"Efesto nacque con una malformazione alla gamba. Era il figlio di Era — la regina degli dèi — ma Era, vedendolo così, lo gettò dall'Olimpo. Cadde per un giorno intero e arrivò sull'isola di Lemno, dove fu raccolto da semplici pescatori. Là imparò il mestiere del fabbro. Divenne il più grande artigiano dell'universo: costruì i palazzi degli dèi, le armature di Achille, i gioielli di Afrodite, le catene invisibili con cui imprigionò la stessa Era che lo aveva rifiutato. Non dimenticò mai.",
+   lettura:"Efesto trasforma la ferita in capolavoro. Il rifiuto non lo distrugge — lo forma. Ma quella ferita originale rimane, e con essa il rancore. È l'archetipo di chi ha dovuto costruire tutto da solo e non riesce a dimenticare chi non c'era.",
+   domanda:"Conosci persone che hanno trasformato un dolore in qualcosa di creativo? Quanto tempo ci vuole prima che una ferita diventi forza — e quando invece rimane solo ferita?"},
+];
+const QF=[
+  {q:'Nel tempo libero preferisci...',opts:[{t:'Studiare, leggere, lavorare a un progetto',a:'atena'},{t:"Fare sport o stare all'aria aperta",a:'artemide'},{t:'Stare in casa, in silenzio, con le mie cose',a:'estia'},{t:'Stare con gli altri, uscire, divertirmi',a:'afrodite'}]},
+  {q:'Di fronte a un conflitto...',opts:[{t:'Analizzo la situazione e cerco la soluzione migliore',a:'atena'},{t:'Reagisco con forza: difendo i miei confini',a:'artemide'},{t:'Cerco di mediare e accontentare tutti',a:'persefone'},{t:'Soffro molto se perdo la persona in conflitto con me',a:'era'}]},
+  {q:"Per te un'amicizia significa soprattutto...",opts:[{t:'Lealtà assoluta e valori condivisi',a:'artemide'},{t:'Sostegno concreto, esserci quando si ha bisogno',a:'demetra'},{t:'Stare bene insieme, ridere, divertirsi',a:'afrodite'},{t:'Dialogo profondo e confronto intellettuale',a:'atena'}]},
+  {q:'Il tuo punto debole, onestamente, è...',opts:[{t:'Faccio fatica a chiedere aiuto — sembrerei debole',a:'atena'},{t:'Mi arrabbio molto se qualcuno viola i miei spazi',a:'artemide'},{t:"Dipendo troppo dall'approvazione degli altri",a:'era'},{t:'Mi perdo ad aiutare gli altri e mi dimentico di me',a:'demetra'}]},
+  {q:'Quando ti innamori...',opts:[{t:"Voglio libertà: l'amore non deve limitarmi",a:'artemide'},{t:'Mi dedico completamente: è il centro della mia vita',a:'era'},{t:'Mi trasformo — è come una corrente elettrica',a:'afrodite'},{t:"Mi adatto e lascio spazio all'altro",a:'persefone'}]},
+];
+const QM=[
+  {q:'Nel tempo libero preferisci...',opts:[{t:'Organizzare, pianificare, lavorare a qualcosa di concreto',a:'zeus'},{t:'Creare: musica, arte, scrittura, sport',a:'apollo'},{t:'Stare con gli altri, ridere, esplorare',a:'dioniso'},{t:'Stare da solo a riflettere o costruire qualcosa',a:'efesto'}]},
+  {q:'Di fronte a un conflitto...',opts:[{t:'Mi impongo: ho ragione e lo dimostro',a:'zeus'},{t:"Reagisco d'istinto — a volte troppo",a:'ares'},{t:'Trovo il modo di mediare e uscirne',a:'ermes'},{t:'Mi ritiro — ho bisogno di elaborare in solitudine',a:'ade'}]},
+  {q:'Per te un amico è soprattutto qualcuno che...',opts:[{t:'Condivide i miei obiettivi e mi sfida a crescere',a:'apollo'},{t:'Ci si diverte insieme senza troppi drammi',a:'dioniso'},{t:'Mi è leale senza giudicarmi',a:'ade'},{t:'Mi capisce istintivamente, senza spiegazioni',a:'poseidone'}]},
+  {q:'Il tuo punto debole, onestamente, è...',opts:[{t:'Non sopporto che qualcuno mi metta in discussione',a:'zeus'},{t:"Reagisco d'impulso e poi me ne pento",a:'ares'},{t:'Mi isolo troppo — è difficile raggiungermi',a:'ade'},{t:'Non so mai fermarmi: cerco sempre la prossima cosa',a:'ermes'}]},
+  {q:'Quando ti innamori...',opts:[{t:'Voglio conquistare — è una sfida',a:'zeus'},{t:"Mi travolge come un'onda, è fisico e totale",a:'poseidone'},{t:'È leggero, giocoso: cerco la sintonia',a:'ermes'},{t:'È intenso e segreto — fatico a mostrarlo',a:'ade'}]},
+];
+let track='f',answers={};
+const palettes={
+  '#1D9E75':{bg:'#E1F5EE',lbl:'#085041'},
+  '#D4537E':{bg:'#FBEAF0',lbl:'#72243E'},
+  '#378ADD':{bg:'#E6F1FB',lbl:'#0C447C'},
+  '#888780':{bg:'#F1EFE8',lbl:'#444441'},
+  '#7F77DD':{bg:'#EEEDFE',lbl:'#3C3489'},
+  '#BA7517':{bg:'#FAEEDA',lbl:'#633806'},
+};
+function mkCard(d){
+  const c=C[d.cat];
+  return`<div class="card" style="border-top-color:${c.b}">
+    <div class="av" style="background:${c.av};color:${c.avt}">${d.ab}</div>
+    <div class="cn">${d.nome}</div>
+    <span class="bg" style="background:${c.bg};color:${c.bgt}">${d.cl}</span>
+    <div class="ds">${d.ds}</div>
+    <div class="lbl">Forze</div>
+    <div class="tags">${d.kw.map(k=>`<span class="tag">${k}</span>`).join('')}</div>
+    <div class="lbl">Ombra</div>
+    <div class="tags"><span class="stag">${d.om}</span></div>
+    <div class="ex">Es: ${d.ex}</div>
+  </div>`;
+}
+function mkLeg(items){
+  return`<div class="leg">${items.map(([l,col])=>`<div class="li"><div class="ld" style="background:${col}"></div><span>${l}</span></div>`).join('')}</div>`;
+}
+function rDee(){
+  document.getElementById('s-dee').innerHTML=
+    mkLeg([['Dee vergini (autonome)','#1D9E75'],['Dee vulnerabili (relazionali)','#D4537E'],['Alchemica','#7F77DD']])+
+    `<div class="grid">${DEE.map(mkCard).join('')}</div>`;
+}
+function rDei(){
+  document.getElementById('s-dei').innerHTML=
+    mkLeg([['Olimpo (potere/mente)','#BA7517'],['Mare (emozioni/istinto)','#378ADD'],['Inferi (profondità)','#888780']])+
+    `<div class="grid">${DEI.map(mkCard).join('')}</div>`;
+}
+function rTavola(){
+  const all=[...DEE.map(d=>({...d,tipo:'Dea'})),...DEI.map(d=>({...d,tipo:'Dio'}))];
+  document.getElementById('s-tavola').innerHTML=`<div class="tbl-w"><table>
+    <tr><th>Nome</th><th>Tipo</th><th>Categoria</th><th>Forze</th><th>Ombra principale</th></tr>
+    ${all.map(d=>{const c=C[d.cat];return`<tr>
+      <td><span style="display:inline-flex;align-items:center;gap:6px"><span style="width:22px;height:22px;border-radius:50%;background:${c.av};color:${c.avt};display:inline-flex;align-items:center;justify-content:center;font-size:8px;font-weight:500">${d.ab}</span>${d.nome}</span></td>
+      <td style="color:#666">${d.tipo}</td>
+      <td><span class="bg" style="background:${c.bg};color:${c.bgt}">${d.cl}</span></td>
+      <td style="color:#666">${d.kw.join(', ')}</td>
+      <td><span class="stag">${d.om}</span></td>
+    </tr>`;}).join('')}
+  </table></div>`;
+}
+function rQuiz(){
+  const qs=track==='f'?QF:QM;
+  document.getElementById('s-quiz').innerHTML=`
+    <div class="qtr">
+      <button class="qt ${track==='f'?'on':''}" onclick="setT('f')">Le dee (femminile)</button>
+      <button class="qt ${track==='m'?'on':''}" onclick="setT('m')">Gli dèi (maschile)</button>
+    </div>
+    ${qs.map((q,qi)=>`<div class="qb">
+      <div class="ql"><span class="qn">${qi+1}. </span>${q.q}</div>
+      <div class="opts">${q.opts.map(o=>`<button class="opt ${answers[qi]===o.a?'sel':''}" onclick="pick(${qi},'${o.a}',this)">${o.t}</button>`).join('')}</div>
+    </div>`).join('')}
+    <button class="sub-btn" onclick="calc()">Scopri il tuo archetipo</button>
+    <div class="res" id="res"></div>`;
+}
+function setT(t){track=t;answers={};rQuiz();}
+function pick(qi,a,el){
+  answers[qi]=a;
+  el.closest('.opts').querySelectorAll('.opt').forEach(b=>b.classList.remove('sel'));
+  el.classList.add('sel');
+}
+function calc(){
+  const qs=track==='f'?QF:QM;
+  if(Object.keys(answers).length<qs.length){alert('Rispondi a tutte le domande!');return;}
+  const sc={};Object.values(answers).forEach(a=>sc[a]=(sc[a]||0)+1);
+  const win=Object.entries(sc).sort((a,b)=>b[1]-a[1])[0][0];
+  const all=[...DEE,...DEI];const arch=all.find(d=>d.id===win);const c=C[arch.cat];
+  const el=document.getElementById('res');
+  el.innerHTML=`
+    <div style="width:56px;height:56px;border-radius:50%;background:${c.av};color:${c.avt};display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500;margin:0 auto .6rem">${arch.ab}</div>
+    <div class="rn">${arch.nome}</div>
+    <span class="bg" style="background:${c.bg};color:${c.bgt};margin-bottom:.75rem;display:inline-block">${arch.cl}</span>
+    <div class="rd">${arch.ds}<br><br><span style="font-weight:500;color:#111">Forze:</span> ${arch.kw.join(', ')}<br><span style="font-weight:500;color:#111">Ombra:</span> ${arch.om}<br><br><span style="color:#999;font-size:12px">Es: ${arch.ex}</span></div>
+    <button class="rst" onclick="resetQ()">Ricomincia</button>`;
+  el.style.display='block';el.scrollIntoView({behavior:'smooth'});
+}
+function resetQ(){answers={};rQuiz();document.getElementById('s-quiz').scrollIntoView({behavior:'smooth'});}
+function rMiti(){
+  document.getElementById('s-miti').innerHTML=MITI.map(m=>{
+    const p=palettes[m.col]||palettes['#888780'];
+    return`<div class="myth" style="border-left-color:${m.col}">
+      <div class="mna" style="color:${m.col}">${m.arch}</div>
+      <div class="mti">${m.titolo}</div>
+      <div class="mtx">${m.testo}</div>
+      <div class="mbox" style="background:${p.bg};border:0.5px solid ${m.col}44">
+        <div class="mbox-lbl" style="color:${p.lbl}">Lettura psicologica</div>
+        <div class="mbox-txt" style="color:${p.lbl}">${m.lettura}</div>
+      </div>
+      <div class="mq">
+        <div class="mq-lbl">Domanda per la classe</div>
+        <div class="mq-txt">${m.domanda}</div>
+      </div>
+    </div>`;
+  }).join('');
+}
+const TABS=[{id:'miti',l:'Miti'},{id:'quiz',l:'Quiz'},{id:'dee',l:'Le dee'},{id:'dei',l:'Gli dèi'},{id:'tavola',l:'Tavola sinottica'}];
+let cur='miti';
+function show(id){
+  cur=id;
+  document.querySelectorAll('.nb').forEach(b=>b.classList.toggle('on',b.dataset.id===id));
+  document.querySelectorAll('.sec').forEach(s=>s.classList.remove('on'));
+  document.getElementById('s-'+id).classList.add('on');
+}
+document.getElementById('nav').innerHTML=TABS.map(t=>`<button class="nb ${t.id===cur?'on':''}" data-id="${t.id}" onclick="show('${t.id}')">${t.l}</button>`).join('');
+rMiti();rQuiz();rDee();rDei();rTavola();show('miti');
+</script>
+</body>
+</html>
